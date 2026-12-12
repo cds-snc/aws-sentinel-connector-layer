@@ -1,3 +1,3 @@
 #!/bin/bash
 
-docker run --rm -v "$PWD:/mnt:ro" koalaman/shellcheck:v0.11.0@sha256:61862eba1fcf09a484ebcc6feea46f1782532571a34ed51fedf90dd25f925a8d -P ./bin/ -x ./.github/workflows/scripts/*.sh
+docker run --rm -v "$PWD:/mnt:ro" koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149 -P ./bin/ -x ./.github/workflows/scripts/*.sh
